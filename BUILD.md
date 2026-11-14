@@ -22,7 +22,7 @@ codex plugin marketplace add tensorviz-org/tensorviz-plugins
 codex plugin add tensorviz@tensorviz-standalone
 ```
 
-For a local catalog, extract `tensorviz-catalog-0.1.45.zip` into a persistent
+For a local catalog, extract `tensorviz-catalog-0.1.46.zip` into a persistent
 directory and use that absolute path instead. Never register the private source
 repository as a marketplace. The compiled runtime downloads on the first
 connection. Updating the plugin selects its new pinned runtime; an existing chat
@@ -45,7 +45,7 @@ these instructions do not claim marketplace acceptance.
 
 ## Tools and integration boundaries
 
-The 0.1.45 host registers **29 MCP tools**. Clients that hide app-only tools
+The 0.1.46 host registers **29 MCP tools**. Clients that hide app-only tools
 expose **25** to the agent. Discover the installed server's tools and
 `list_models` capabilities before use.
 
@@ -82,7 +82,7 @@ listing.
 
 ### Compiled platform matrix
 
-The 0.1.45 production pipeline assembles six independently validated native
+The 0.1.46 production pipeline assembles six independently validated native
 archives: `darwin-arm64`, `darwin-x64`, `linux-x64`, `linux-arm64`, `win32-x64`,
 and `win32-arm64`. Linux x64 targets glibc >=2.31; Linux ARM64 targets >=2.35.
 The CPython 3.12 ABI must match the target's pinned runtime lock. A working host
@@ -105,7 +105,7 @@ The local exporter reads `plugin/packaging/public/` and preserves version
 placeholders in these source templates. `PUBLICATION.json` records the exact
 integration inventory, hashes and runtime provenance. Both client locks must
 match the publication lock. The source repository native release workflow publishes
-runtime archives, client ZIPs, and the catalog ZIP under `v0.1.45`,
+runtime archives, client ZIPs, and the catalog ZIP under `v0.1.46`,
 in the public distribution repository. Tags identify audited export commits;
 PUBLICATION.json binds each export to its reviewed private source SHA. It never
 replaces source main or copies private Git history.

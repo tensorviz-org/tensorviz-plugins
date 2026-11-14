@@ -55,17 +55,17 @@ A complete catalog ZIP is also available for local marketplace installation.
 For a manual download, open the
 [Releases page](https://github.com/tensorviz-org/tensorviz-plugins/releases),
 choose a version, expand **Assets**, and download the ZIP for your app.
-The links below are for **[preview 0.1.45](https://github.com/tensorviz-org/tensorviz-plugins/releases/tag/v0.1.45)**:
+The links below are for **[preview 0.1.46](https://github.com/tensorviz-org/tensorviz-plugins/releases/tag/v0.1.46)**:
 
 | Client | Plugin download | Installation |
 | --- | --- | --- |
-| Codex | [tensorviz-catalog-0.1.45.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.45/tensorviz-catalog-0.1.45.zip) | [Codex instructions](#install-in-codex) |
-| Claude Code | [tensorviz-catalog-0.1.45.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.45/tensorviz-catalog-0.1.45.zip) | [Claude Code instructions](#install-in-claude-code) |
-| Cursor | [tensorviz-cursor-0.1.45.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.45/tensorviz-cursor-0.1.45.zip) | [Cursor instructions](#install-in-cursor) |
+| Codex | [tensorviz-catalog-0.1.46.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.46/tensorviz-catalog-0.1.46.zip) | [Codex instructions](#install-in-codex) |
+| Claude Code | [tensorviz-catalog-0.1.46.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.46/tensorviz-catalog-0.1.46.zip) | [Claude Code instructions](#install-in-claude-code) |
+| Cursor | [tensorviz-cursor-0.1.46.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.46/tensorviz-cursor-0.1.46.zip) | [Cursor instructions](#install-in-cursor) |
 
 The catalog ZIP contains the local marketplaces and both client directories.
-Extract it into a persistent directory, for example `~/tensorviz-catalog-0.1.45`.
-The separate `tensorviz-0.1.45.zip` and Cursor ZIP contain single plugins,
+Extract it into a persistent directory, for example `~/tensorviz-catalog-0.1.46`.
+The separate `tensorviz-0.1.46.zip` and Cursor ZIP contain single plugins,
 not catalogs; do not pass those to `plugin marketplace add`. See
 [local installation](docs/installation.md#install-from-a-local-repository).
 
@@ -146,13 +146,13 @@ Use the **Cursor ZIP** linked above. Its launcher configuration is different
 from the Codex/Claude package. Install or update [Cursor](https://cursor.com/downloads)
 first.
 
-1. Download `tensorviz-cursor-0.1.45.zip` to your Downloads folder.
+1. Download `tensorviz-cursor-0.1.46.zip` to your Downloads folder.
 2. Keep the ZIP file in Downloads. Open the macOS **Terminal** app and, for a
    fresh installation, run:
 
    ```sh
    mkdir -p "$HOME/.cursor/plugins/local/tensorviz"
-   unzip "$HOME/Downloads/tensorviz-cursor-0.1.45.zip" \
+   unzip "$HOME/Downloads/tensorviz-cursor-0.1.46.zip" \
      -d "$HOME/.cursor/plugins/local/tensorviz"
    ```
 
@@ -161,7 +161,7 @@ first.
    tensorViz installed, follow the [update instructions](docs/installation.md#update-or-remove)
    instead of extracting over its existing files.
    These commands create Cursor's local plugin folder and unpack tensorViz into
-   it. If you downloaded a different version, replace `0.1.45` in the command
+   it. If you downloaded a different version, replace `0.1.46` in the command
    with that version.
 3. Restart Cursor or press **Command + Shift + P** and run
    **Developer: Reload Window** from the Command Palette.
