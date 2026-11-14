@@ -22,7 +22,7 @@ codex plugin marketplace add tensorviz-org/tensorviz-plugins
 codex plugin add tensorviz@tensorviz-standalone
 ```
 
-For a local catalog, extract `tensorviz-catalog-0.1.44.zip` into a persistent
+For a local catalog, extract `tensorviz-catalog-0.1.45.zip` into a persistent
 directory and use that absolute path instead. Never register the private source
 repository as a marketplace. The compiled runtime downloads on the first
 connection. Updating the plugin selects its new pinned runtime; an existing chat
@@ -45,7 +45,7 @@ these instructions do not claim marketplace acceptance.
 
 ## Tools and integration boundaries
 
-The 0.1.44 host registers **29 MCP tools**. Clients that hide app-only tools
+The 0.1.45 host registers **29 MCP tools**. Clients that hide app-only tools
 expose **25** to the agent. Discover the installed server's tools and
 `list_models` capabilities before use.
 
@@ -82,11 +82,15 @@ listing.
 
 ### Compiled platform matrix
 
-The 0.1.44 candidate can pin `darwin-arm64` and `linux-x64` runtime archives,
-each with its own JSON lock manifest. The backend requires CPython 3.12 with ABI
-`cpython-312-darwin` or `cpython-312-x86_64-linux-gnu` respectively. Linux requires
-glibc >=2.31; Windows, Linux ARM64, Intel Mac and musl builds are unsupported.
-No separate Node.js install or source fallback is provided.
+The 0.1.45 production pipeline assembles six independently validated native
+archives: `darwin-arm64`, `darwin-x64`, `linux-x64`, `linux-arm64`, `win32-x64`,
+and `win32-arm64`. Linux x64 targets glibc >=2.31; Linux ARM64 targets >=2.35.
+The CPython 3.12 ABI must match the target's pinned runtime lock. A working host
+and service do not imply a compatible PyTorch wheel is available for every model.
+No separate Node.js install or source fallback is provided. Windows Codex uses
+an architecture-specific compiled bootstrap with independent source/hash
+provenance; Windows Claude Code/Cursor and musl are outside this catalog's scope.
+Old operating-system versions not covered by native acceptance are not promised.
 
 Format-1 locks still describe one runtime. Format-2 catalogs map platforms to
 independently hashed, size-bounded HTTPS assets of the same version. The launcher
@@ -101,7 +105,7 @@ The local exporter reads `plugin/packaging/public/` and preserves version
 placeholders in these source templates. `PUBLICATION.json` records the exact
 integration inventory, hashes and runtime provenance. Both client locks must
 match the publication lock. The source repository native release workflow publishes
-runtime archives, client ZIPs, and the catalog ZIP under `v0.1.44`,
+runtime archives, client ZIPs, and the catalog ZIP under `v0.1.45`,
 in the public distribution repository. Tags identify audited export commits;
 PUBLICATION.json binds each export to its reviewed private source SHA. It never
 replaces source main or copies private Git history.
@@ -144,3 +148,4 @@ profile controls and `TENSORVIZ_DATA_DIR` for isolated permission, service and
 workspace state. Do not redirect the user's home, copy credentials or assume a
 second desktop instance uses an isolated profile. Verify the actual app process
 and profile before changing plugin settings.
+

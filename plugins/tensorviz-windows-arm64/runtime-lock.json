@@ -1,0 +1,9 @@
+{
+  "formatVersion": 1,
+  "version": "0.1.45",
+  "platform": "win32-arm64",
+  "pythonABI": "cp312-win_arm64",
+  "sha256": "9312b7aba4b2a3d905ecd4402f361ed075b3ae07b5eeed8a91a3b64a2ae04345",
+  "bytes": 32780589,
+  "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.45/tensorviz-runtime-0.1.45-win32-arm64.tar.gz"
+}

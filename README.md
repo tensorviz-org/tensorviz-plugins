@@ -22,15 +22,18 @@ refresh the graph after editing your model.
 [Claude Code](#install-in-claude-code) · [Cursor](#install-in-cursor) ·
 [T3 Code](#install-in-t3-code)
 
-This compiled candidate supports **Apple Silicon Macs and Linux x64 with glibc 2.31+**. The plugin runs locally and does
+This compiled candidate supports **macOS ARM64/x64, Linux glibc x64/ARM64, and native Windows x64/ARM64 in Codex**. The plugin runs locally and does
 not require the tensorViz VS Code extension or a separate Node.js installation.
 
 ## Requirements
 
-- **macOS on Apple Silicon or Linux x64 with glibc 2.31 or newer**. Linux also
-  needs `/usr/bin/python3` for launcher metadata, `curl`, `sha256sum` and `tar`.
-  This compiled preview targets CPU capture. Windows, Linux ARM64, Intel Macs
-  and musl are unsupported; CUDA capture remains unverified.
+- A platform pinned in the release catalog: **macOS ARM64/x64; Linux x64
+  glibc 2.31+ or ARM64 glibc 2.35+; Windows x64/ARM64**. Linux also needs
+  `/usr/bin/python3`, `curl`, `sha256sum` and `tar`. Windows uses the separate
+  architecture-specific **Codex** entry described in [installation notes](docs/installation.md#windows-codex).
+  Windows Claude Code/Cursor and musl are not supported by this catalog.
+  Runtime startup and model capture are separate capabilities; availability of
+  matching PyTorch wheels/model dependencies is not guaranteed. CUDA remains unverified.
 - **CPython 3.12** with compatible PyTorch and your model's dependencies, or
   tensorViz's managed Python setup when no compatible environment is available.
 - A local PyTorch model project and **Codex, Claude Code, Cursor, or T3 Code with its Codex provider** with plugins
@@ -52,17 +55,17 @@ A complete catalog ZIP is also available for local marketplace installation.
 For a manual download, open the
 [Releases page](https://github.com/tensorviz-org/tensorviz-plugins/releases),
 choose a version, expand **Assets**, and download the ZIP for your app.
-The links below are for **[preview 0.1.44](https://github.com/tensorviz-org/tensorviz-plugins/releases/tag/v0.1.44)**:
+The links below are for **[preview 0.1.45](https://github.com/tensorviz-org/tensorviz-plugins/releases/tag/v0.1.45)**:
 
 | Client | Plugin download | Installation |
 | --- | --- | --- |
-| Codex | [tensorviz-catalog-0.1.44.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.44/tensorviz-catalog-0.1.44.zip) | [Codex instructions](#install-in-codex) |
-| Claude Code | [tensorviz-catalog-0.1.44.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.44/tensorviz-catalog-0.1.44.zip) | [Claude Code instructions](#install-in-claude-code) |
-| Cursor | [tensorviz-cursor-0.1.44.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.44/tensorviz-cursor-0.1.44.zip) | [Cursor instructions](#install-in-cursor) |
+| Codex | [tensorviz-catalog-0.1.45.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.45/tensorviz-catalog-0.1.45.zip) | [Codex instructions](#install-in-codex) |
+| Claude Code | [tensorviz-catalog-0.1.45.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.45/tensorviz-catalog-0.1.45.zip) | [Claude Code instructions](#install-in-claude-code) |
+| Cursor | [tensorviz-cursor-0.1.45.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.45/tensorviz-cursor-0.1.45.zip) | [Cursor instructions](#install-in-cursor) |
 
 The catalog ZIP contains the local marketplaces and both client directories.
-Extract it into a persistent directory, for example `~/tensorviz-catalog-0.1.44`.
-The separate `tensorviz-0.1.44.zip` and Cursor ZIP contain single plugins,
+Extract it into a persistent directory, for example `~/tensorviz-catalog-0.1.45`.
+The separate `tensorviz-0.1.45.zip` and Cursor ZIP contain single plugins,
 not catalogs; do not pass those to `plugin marketplace add`. See
 [local installation](docs/installation.md#install-from-a-local-repository).
 
@@ -143,13 +146,13 @@ Use the **Cursor ZIP** linked above. Its launcher configuration is different
 from the Codex/Claude package. Install or update [Cursor](https://cursor.com/downloads)
 first.
 
-1. Download `tensorviz-cursor-0.1.44.zip` to your Downloads folder.
+1. Download `tensorviz-cursor-0.1.45.zip` to your Downloads folder.
 2. Keep the ZIP file in Downloads. Open the macOS **Terminal** app and, for a
    fresh installation, run:
 
    ```sh
    mkdir -p "$HOME/.cursor/plugins/local/tensorviz"
-   unzip "$HOME/Downloads/tensorviz-cursor-0.1.44.zip" \
+   unzip "$HOME/Downloads/tensorviz-cursor-0.1.45.zip" \
      -d "$HOME/.cursor/plugins/local/tensorviz"
    ```
 
@@ -158,7 +161,7 @@ first.
    tensorViz installed, follow the [update instructions](docs/installation.md#update-or-remove)
    instead of extracting over its existing files.
    These commands create Cursor's local plugin folder and unpack tensorViz into
-   it. If you downloaded a different version, replace `0.1.44` in the command
+   it. If you downloaded a different version, replace `0.1.45` in the command
    with that version.
 3. Restart Cursor or press **Command + Shift + P** and run
    **Developer: Reload Window** from the Command Palette.
@@ -255,3 +258,4 @@ not include canvas content. Graph evidence returned through MCP enters the codin
 client and may enter its model-provider conversation. TensorViz does not operate a
 cloud ingestion service. Recipes, captures, runtime caches and permission records
 remain on the user's machine until removed. See [privacy](PRIVACY.md) for details.
+

@@ -12,6 +12,30 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "tensorviz-windows-x64",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tensorviz-windows-x64"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "tensorviz-windows-arm64",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tensorviz-windows-arm64"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
     }
   ]
 }
