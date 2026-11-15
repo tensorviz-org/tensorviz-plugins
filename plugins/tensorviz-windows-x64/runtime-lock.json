@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
-  "version": "0.1.46",
+  "version": "0.1.47",
   "platform": "win32-x64",
   "pythonABI": "cp312-win_amd64",
-  "sha256": "c20a94160921c7b4d1e03860c2aa7fe5d9d2a5760de7caef8b52d143cdfbd6a9",
-  "bytes": 35615156,
-  "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.46/tensorviz-runtime-0.1.46-win32-x64.tar.gz"
+  "sha256": "f1f7991c24b5a97d5808c1d4d2ab5a9338b65f5a171574550f385fcef85ac1f0",
+  "bytes": 35614700,
+  "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.47/tensorviz-runtime-0.1.47-win32-x64.tar.gz"
 }

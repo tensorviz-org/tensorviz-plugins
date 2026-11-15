@@ -10,7 +10,7 @@
 - [Release export preservation — October 13, 2026](#release-export-preservation-october-13-2026)
 
 The [README](../README.md) contains the download links, client installation
-commands, and first-use prompts for the published 0.1.46 preview. This guide covers
+commands, and first-use prompts for the published 0.1.47 preview. This guide covers
 local repository installation, updates, and common setup problems.
 
 The release catalog pins macOS ARM64/x64, Linux x64 (glibc >=2.31), Linux ARM64
@@ -29,8 +29,8 @@ local launcher and Codex tests.
 
 ## Install from a local repository
 
-Download and extract [the 0.1.46 catalog ZIP](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.46/tensorviz-catalog-0.1.46.zip)
-into a persistent folder, for example `~/tensorviz-catalog-0.1.46`.
+Download and extract [the 0.1.47 catalog ZIP](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v0.1.47/tensorviz-catalog-0.1.47.zip)
+into a persistent folder, for example `~/tensorviz-catalog-0.1.47`.
 It contains `.agents/plugins/marketplace.json`, `.claude-plugin/marketplace.json`,
 and the plugin directories with pinned runtime locks. The separate per-client
 plugin ZIPs do not contain the marketplace catalogs.
@@ -43,12 +43,12 @@ Then choose your client, replacing the example path with the absolute path to
 the extracted catalog:
 
 ```sh
-codex plugin marketplace add /absolute/path/to/tensorviz-catalog-0.1.46
+codex plugin marketplace add /absolute/path/to/tensorviz-catalog-0.1.47
 codex plugin add tensorviz@tensorviz-standalone
 ```
 
 ```sh
-claude plugin marketplace add /absolute/path/to/tensorviz-catalog-0.1.46
+claude plugin marketplace add /absolute/path/to/tensorviz-catalog-0.1.47
 claude plugin install tensorviz@tensorviz-standalone --scope user
 ```
 
@@ -64,7 +64,7 @@ Use the complete catalog ZIP above, extract it to a persistent directory, then
 run these commands in PowerShell with the matching native Codex installation:
 
 ```powershell
-codex plugin marketplace add C:\path\to\tensorviz-catalog-0.1.46
+codex plugin marketplace add C:\path\to\tensorviz-catalog-0.1.47
 codex plugin add tensorviz-windows-x64@tensorviz-standalone
 ```
 
@@ -123,17 +123,27 @@ and extracts separate session files. See [runtime details](../BUILD.md).
 ## Update or remove
 
 To update, download the new catalog ZIP, keep the previous complete folder for
-rollback, and replace the catalog directory with the complete new export. Do not
-merge files from different releases. Then refresh Codex:
+rollback, and replace the catalog directory at its registered path with the
+complete new export. Do not merge files from different releases. Then reinstall
+the plugin from that local catalog:
+
+```sh
+codex plugin add tensorviz@tensorviz-standalone --json
+```
+
+`marketplace upgrade` only refreshes Git marketplaces; it rejects a marketplace
+registered from a local folder. If you registered the marketplace from Git
+instead of an extracted catalog, refresh it before reinstalling:
 
 ```sh
 codex plugin marketplace upgrade tensorviz-standalone
 codex plugin add tensorviz@tensorviz-standalone --json
 ```
 
-Run both commands in the same execution environment and Codex profile as the
-failing chat. Confirm `version` and `installedPath` in the install result, then
-start a new chat or restart the client. A catalog refresh alone can leave the old
+Run the commands for your marketplace source in the same execution environment
+and Codex profile as the failing chat. Confirm `version` and `installedPath` in
+the install result, then start a new chat or restart the client. A catalog refresh
+alone can leave the old
 plugin cache installed; `plugin list` is not sufficient evidence of replacement.
 Updating your Mac does not update a separate Linux/remote/cloud profile.
 
