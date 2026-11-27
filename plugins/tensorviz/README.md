@@ -1,5 +1,5 @@
 <!-- Compiled release archive template. Workflows run in tensorviz-org/tensorviz;
-public releases and the installation catalog stay in tensorviz-org/tensorviz. -->
+public releases and the installation catalog stay in tensorviz-org/tensorviz-plugins. -->
 
 # tensorViz for coding agents
 
@@ -57,15 +57,15 @@ from that host; SSH environment variables do not select a desktop runtime.
 A complete catalog ZIP is also available for local marketplace installation.
 
 For a manual download, open the
-[Releases page](https://github.com/tensorviz-org/tensorviz/releases),
+[Releases page](https://github.com/tensorviz-org/tensorviz-plugins/releases),
 choose a version, expand **Assets**, and download the ZIP for your app.
-The links below are for **[preview 1.0.3](https://github.com/tensorviz-org/tensorviz/releases/tag/v1.0.3)**:
+The links below are for **[preview 1.0.3](https://github.com/tensorviz-org/tensorviz-plugins/releases/tag/v1.0.3)**:
 
 | Client | Plugin download | Installation |
 | --- | --- | --- |
-| Codex | [tensorviz-catalog-1.0.3.zip](https://github.com/tensorviz-org/tensorviz/releases/download/v1.0.3/tensorviz-catalog-1.0.3.zip) | [Codex instructions](#install-in-codex) |
-| Claude Code | [tensorviz-catalog-1.0.3.zip](https://github.com/tensorviz-org/tensorviz/releases/download/v1.0.3/tensorviz-catalog-1.0.3.zip) | [Claude Code instructions](#install-in-claude-code) |
-| Cursor | [tensorviz-cursor-1.0.3.zip](https://github.com/tensorviz-org/tensorviz/releases/download/v1.0.3/tensorviz-cursor-1.0.3.zip) | [Cursor instructions](#install-in-cursor) |
+| Codex | [tensorviz-catalog-1.0.3.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-catalog-1.0.3.zip) | [Codex instructions](#install-in-codex) |
+| Claude Code | [tensorviz-catalog-1.0.3.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-catalog-1.0.3.zip) | [Claude Code instructions](#install-in-claude-code) |
+| Cursor | [tensorviz-cursor-1.0.3.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-cursor-1.0.3.zip) | [Cursor instructions](#install-in-cursor) |
 
 The catalog ZIP contains the local marketplaces and both client directories.
 Extract it into a persistent directory, for example `~/tensorviz-catalog-1.0.3`.
@@ -92,7 +92,7 @@ client marketplace listing.
    server for an SSH session. Run these commands one at a time:
 
    ```sh
-   codex plugin marketplace add tensorviz-org/tensorviz
+   codex plugin marketplace add tensorviz-org/tensorviz-plugins
    codex plugin add tensorviz@tensorviz-standalone
    ```
 
@@ -122,7 +122,7 @@ Install or update [Claude Code](https://code.claude.com/docs/en/setup) first.
 Open a terminal on the MCP execution host, then run:
 
 ```sh
-claude plugin marketplace add tensorviz-org/tensorviz
+claude plugin marketplace add tensorviz-org/tensorviz-plugins
 claude plugin install tensorviz@tensorviz-standalone --scope user
 ```
 
@@ -132,7 +132,7 @@ your user account, so it is available across projects.
 Alternatively, inside an interactive Claude Code session, run:
 
 ```text
-/plugin marketplace add tensorviz-org/tensorviz
+/plugin marketplace add tensorviz-org/tensorviz-plugins
 /plugin install tensorviz@tensorviz-standalone
 ```
 

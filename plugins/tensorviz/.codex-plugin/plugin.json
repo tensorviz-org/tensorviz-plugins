@@ -7,7 +7,7 @@
     "url": "https://tensorviz.dev"
   },
   "homepage": "https://tensorviz.dev",
-  "repository": "https://github.com/tensorviz-org/tensorviz",
+  "repository": "https://github.com/tensorviz-org/tensorviz-plugins",
   "skills": "./skills/",
   "interface": {
     "displayName": "tensorViz",
@@ -25,9 +25,9 @@
       "Explain this PyTorch model and show its TensorViz graph."
     ],
     "websiteURL": "https://tensorviz.dev",
-    "supportURL": "https://github.com/tensorviz-org/tensorviz/blob/main/distribution/plugin-catalog/SUPPORT.md",
-    "privacyPolicyURL": "https://github.com/tensorviz-org/tensorviz/blob/main/distribution/plugin-catalog/PRIVACY.md",
-    "termsOfServiceURL": "https://github.com/tensorviz-org/tensorviz/blob/main/distribution/plugin-catalog/TERMS.md"
+    "supportURL": "https://github.com/tensorviz-org/tensorviz-plugins/blob/main/SUPPORT.md",
+    "privacyPolicyURL": "https://github.com/tensorviz-org/tensorviz-plugins/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/tensorviz-org/tensorviz-plugins/blob/main/TERMS.md"
   },
   "mcpServers": "./.mcp.json"
 }

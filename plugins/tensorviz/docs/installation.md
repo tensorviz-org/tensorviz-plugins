@@ -34,7 +34,7 @@ local launcher and Codex tests.
 
 ## Install from a local repository
 
-Download and extract [the 1.0.3 catalog ZIP](https://github.com/tensorviz-org/tensorviz/releases/download/v1.0.3/tensorviz-catalog-1.0.3.zip)
+Download and extract [the 1.0.3 catalog ZIP](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-catalog-1.0.3.zip)
 into a persistent folder, for example `~/tensorviz-catalog-1.0.3`.
 It contains `.agents/plugins/marketplace.json`, `.claude-plugin/marketplace.json`,
 and the plugin directories with pinned runtime locks. The separate per-client

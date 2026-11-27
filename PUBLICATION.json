@@ -14,7 +14,7 @@
         "pythonABI": "cpython-312-darwin",
         "sha256": "3710826789a5e1d02d9bc5a5bde83d878af4d3dfab1fab8516f64221565fab75",
         "bytes": 36348258,
-        "url": "https://github.com/tensorviz-org/tensorviz/releases/download/v1.0.3/tensorviz-runtime-1.0.3-darwin-arm64.tar.gz"
+        "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-darwin-arm64.tar.gz"
       },
       "darwin-x64": {
         "formatVersion": 1,
@@ -23,7 +23,7 @@
         "pythonABI": "cpython-312-darwin",
         "sha256": "31bb8efc9a7a424b3dc029e6a02b4d9f9bd8e8e87d1972f1cce7b81d53bb6dcf",
         "bytes": 38447113,
-        "url": "https://github.com/tensorviz-org/tensorviz/releases/download/v1.0.3/tensorviz-runtime-1.0.3-darwin-x64.tar.gz"
+        "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-darwin-x64.tar.gz"
       },
       "linux-arm64": {
         "formatVersion": 1,
@@ -32,7 +32,7 @@
         "pythonABI": "cpython-312-aarch64-linux-gnu",
         "sha256": "54679380376a3773b77cc40cb1fec16700f759aadbc5df06754cd04908d47a60",
         "bytes": 42393368,
-        "url": "https://github.com/tensorviz-org/tensorviz/releases/download/v1.0.3/tensorviz-runtime-1.0.3-linux-arm64.tar.gz"
+        "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-linux-arm64.tar.gz"
       },
       "linux-x64": {
         "formatVersion": 1,
@@ -41,7 +41,7 @@
         "pythonABI": "cpython-312-x86_64-linux-gnu",
         "sha256": "d18cd774b90947d092058a6a702809542f41428b92f88ad561a59db586df1c5d",
         "bytes": 43579023,
-        "url": "https://github.com/tensorviz-org/tensorviz/releases/download/v1.0.3/tensorviz-runtime-1.0.3-linux-x64.tar.gz"
+        "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-linux-x64.tar.gz"
       },
       "win32-arm64": {
         "formatVersion": 1,
@@ -50,7 +50,7 @@
         "pythonABI": "cp312-win_arm64",
         "sha256": "618a07a40d27f4da76f750ccc56f9fdceb34c70669fa0f9570fae5c09b1453b8",
         "bytes": 32848809,
-        "url": "https://github.com/tensorviz-org/tensorviz/releases/download/v1.0.3/tensorviz-runtime-1.0.3-win32-arm64.tar.gz"
+        "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-win32-arm64.tar.gz"
       },
       "win32-x64": {
         "formatVersion": 1,
@@ -59,7 +59,7 @@
         "pythonABI": "cp312-win_amd64",
         "sha256": "c5a2e8c026093218b9176d248cfab878b3f74979b4e6b339d722820ba3d6913b",
         "bytes": 35660112,
-        "url": "https://github.com/tensorviz-org/tensorviz/releases/download/v1.0.3/tensorviz-runtime-1.0.3-win32-x64.tar.gz"
+        "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-win32-x64.tar.gz"
       }
     }
   },
@@ -67,42 +67,42 @@
     ".agents/plugins/marketplace.json": "4d603825f6e20d44a32539aeae83d1661752393c23b74e027dc5e1df33285402",
     ".claude-plugin/marketplace.json": "a8f63f061ca74e3765dd2ac70aabe863b2a68aaea218c2467e327214a841d91d",
     ".cursor-plugin/marketplace.json": "45202348134d3c8ed063415e01730cc05d16d25074a7375fe17b43ab8b469762",
-    "BUILD.md": "56bb505457dacdd346f260e20b8e180b599ebed1c04bf4bc9060e0191b7fd011",
+    "BUILD.md": "5a1180a04ab09b96e73c63a203a79c268bf07f512246cbbbd7bdd8cc13ed3533",
     "LICENSE": "86f0c26b61a8208b570903bfaf5816c35ad0195031c3bd8f9ecefef31c9cc11e",
     "PRIVACY.md": "4b0464e308bf99df71048225fba740f6f0efaea68b2f32accbaafc7b27c76d7f",
-    "README.md": "76b35ddd37bc7b3d5e1f3587e4cc165016e724c215cd4239d10f9c907e7f20de",
-    "SUPPORT.md": "f9cfa6c7505fd6eaa92b96f22fe5296a1446f6cdf7e789403602919944ac41dd",
+    "README.md": "72c464c5b826632dfe017db07b85c6741bed236654c1fc04115e989af6755e7c",
+    "SUPPORT.md": "d289309fbfd48738cce26213de3fbce0ebd8b73acc62f7a32d9aa5ca108b2388",
     "TERMS.md": "ed36ab0bed69682325a17fcf68665353d695cce13eae401f73e17fbf5417a672",
-    "cursor/plugins/tensorviz/.claude-plugin/plugin.json": "c4a60bdbff31c209ba2a28a6478fa6f0e8b1e3faf4edcce3013cdbe2b8e520eb",
-    "cursor/plugins/tensorviz/.codex-plugin/plugin.json": "ab0ce763294d4607046a9d1e50edf315560c5965f9be2fb822404d24e5f541f2",
-    "cursor/plugins/tensorviz/.cursor-plugin/plugin.json": "036a6c1deb4d3003b41cf68fff733cb8469b6d3a8485e681cb61c4db3398152e",
+    "cursor/plugins/tensorviz/.claude-plugin/plugin.json": "7f2d5ee0170b77c325358d133c04062abfd249c14538bd432c3441835183214c",
+    "cursor/plugins/tensorviz/.codex-plugin/plugin.json": "44c7c568220468df4645dd90bceaa71e171e276f72fe42ef2cb5217252c64882",
+    "cursor/plugins/tensorviz/.cursor-plugin/plugin.json": "b837e480fc1c0aebb1dc2dd7a820a372f0eb03429715543996dad83204a770a5",
     "cursor/plugins/tensorviz/.mcp.json": "c101944b93291885b63872a2e8c1a2ce0d7c7e264d514639a19a6c1c00050e67",
-    "cursor/plugins/tensorviz/BUILD.md": "56bb505457dacdd346f260e20b8e180b599ebed1c04bf4bc9060e0191b7fd011",
+    "cursor/plugins/tensorviz/BUILD.md": "5a1180a04ab09b96e73c63a203a79c268bf07f512246cbbbd7bdd8cc13ed3533",
     "cursor/plugins/tensorviz/PRIVACY.md": "4b0464e308bf99df71048225fba740f6f0efaea68b2f32accbaafc7b27c76d7f",
-    "cursor/plugins/tensorviz/README.md": "76b35ddd37bc7b3d5e1f3587e4cc165016e724c215cd4239d10f9c907e7f20de",
-    "cursor/plugins/tensorviz/SUPPORT.md": "f9cfa6c7505fd6eaa92b96f22fe5296a1446f6cdf7e789403602919944ac41dd",
+    "cursor/plugins/tensorviz/README.md": "72c464c5b826632dfe017db07b85c6741bed236654c1fc04115e989af6755e7c",
+    "cursor/plugins/tensorviz/SUPPORT.md": "d289309fbfd48738cce26213de3fbce0ebd8b73acc62f7a32d9aa5ca108b2388",
     "cursor/plugins/tensorviz/TERMS.md": "ed36ab0bed69682325a17fcf68665353d695cce13eae401f73e17fbf5417a672",
     "cursor/plugins/tensorviz/assets/logo.png": "f9f2f288f9e42d2131d757f33fc16f71eedfb23d75b88a6d82a5615898e34561",
-    "cursor/plugins/tensorviz/docs/installation.md": "8a97187a81063b1d13f72869a515ce75ee0939e8f3c8999f9c0bcc03ee616911",
+    "cursor/plugins/tensorviz/docs/installation.md": "49e6af57e4649664e4ee77e0f70723cfd5bfed32760d5f15281c64efd340e924",
     "cursor/plugins/tensorviz/mcp.json": "a6ae739334a8304e1cc2dc8fc930e4f1310d501362ea064cca9a047679affc81",
-    "cursor/plugins/tensorviz/plugin.json": "9723bde439763b9bf6bacb2b32d74fc77f35d547d5ff8d07d89718da6e678f03",
-    "cursor/plugins/tensorviz/runtime-lock.json": "6dc34b81e001ecc7a29627ec0702b381818cb511755cffe9c1314f261ec8b9e9",
+    "cursor/plugins/tensorviz/plugin.json": "551389c3269b96a741af34f41739f859067b5e36f6f4f7c3146c3380884afdb1",
+    "cursor/plugins/tensorviz/runtime-lock.json": "47dc824f170d10b215717404981aff6fc63af526556323a75da1d6a6052f2bc6",
     "cursor/plugins/tensorviz/scripts/launch.sh": "bccb10e7a0244946c9b4e1b2143fd92d0faf4a878093cf36cb867786a1cac541",
     "cursor/plugins/tensorviz/skills/model-workflow/SKILL.md": "3595234e04ea35eeb646716beaedfd0bbbaec3e0b4b1746e303a01abf75037f4",
-    "docs/installation.md": "8a97187a81063b1d13f72869a515ce75ee0939e8f3c8999f9c0bcc03ee616911",
-    "plugins/tensorviz/.claude-plugin/plugin.json": "c4a60bdbff31c209ba2a28a6478fa6f0e8b1e3faf4edcce3013cdbe2b8e520eb",
-    "plugins/tensorviz/.codex-plugin/plugin.json": "ab0ce763294d4607046a9d1e50edf315560c5965f9be2fb822404d24e5f541f2",
+    "docs/installation.md": "49e6af57e4649664e4ee77e0f70723cfd5bfed32760d5f15281c64efd340e924",
+    "plugins/tensorviz/.claude-plugin/plugin.json": "7f2d5ee0170b77c325358d133c04062abfd249c14538bd432c3441835183214c",
+    "plugins/tensorviz/.codex-plugin/plugin.json": "44c7c568220468df4645dd90bceaa71e171e276f72fe42ef2cb5217252c64882",
     "plugins/tensorviz/.mcp.json": "991575529050b6f60f3fe7511c7b6f7b22134f04d613bdeadc2caf0077f1814b",
-    "plugins/tensorviz/BUILD.md": "56bb505457dacdd346f260e20b8e180b599ebed1c04bf4bc9060e0191b7fd011",
+    "plugins/tensorviz/BUILD.md": "5a1180a04ab09b96e73c63a203a79c268bf07f512246cbbbd7bdd8cc13ed3533",
     "plugins/tensorviz/PRIVACY.md": "4b0464e308bf99df71048225fba740f6f0efaea68b2f32accbaafc7b27c76d7f",
-    "plugins/tensorviz/README.md": "76b35ddd37bc7b3d5e1f3587e4cc165016e724c215cd4239d10f9c907e7f20de",
-    "plugins/tensorviz/SUPPORT.md": "f9cfa6c7505fd6eaa92b96f22fe5296a1446f6cdf7e789403602919944ac41dd",
+    "plugins/tensorviz/README.md": "72c464c5b826632dfe017db07b85c6741bed236654c1fc04115e989af6755e7c",
+    "plugins/tensorviz/SUPPORT.md": "d289309fbfd48738cce26213de3fbce0ebd8b73acc62f7a32d9aa5ca108b2388",
     "plugins/tensorviz/TERMS.md": "ed36ab0bed69682325a17fcf68665353d695cce13eae401f73e17fbf5417a672",
     "plugins/tensorviz/assets/logo.png": "f9f2f288f9e42d2131d757f33fc16f71eedfb23d75b88a6d82a5615898e34561",
-    "plugins/tensorviz/docs/installation.md": "8a97187a81063b1d13f72869a515ce75ee0939e8f3c8999f9c0bcc03ee616911",
+    "plugins/tensorviz/docs/installation.md": "49e6af57e4649664e4ee77e0f70723cfd5bfed32760d5f15281c64efd340e924",
     "plugins/tensorviz/mcp.json": "7e2976d603a026184b648d344e9b9415dd6a1db893b2a39bcaaaf3d3ab3bba9b",
-    "plugins/tensorviz/plugin.json": "9723bde439763b9bf6bacb2b32d74fc77f35d547d5ff8d07d89718da6e678f03",
-    "plugins/tensorviz/runtime-lock.json": "6dc34b81e001ecc7a29627ec0702b381818cb511755cffe9c1314f261ec8b9e9",
+    "plugins/tensorviz/plugin.json": "551389c3269b96a741af34f41739f859067b5e36f6f4f7c3146c3380884afdb1",
+    "plugins/tensorviz/runtime-lock.json": "47dc824f170d10b215717404981aff6fc63af526556323a75da1d6a6052f2bc6",
     "plugins/tensorviz/scripts/launch.sh": "bccb10e7a0244946c9b4e1b2143fd92d0faf4a878093cf36cb867786a1cac541",
     "plugins/tensorviz/skills/model-workflow/SKILL.md": "3595234e04ea35eeb646716beaedfd0bbbaec3e0b4b1746e303a01abf75037f4",
     "plugins/tensorviz-windows-arm64/.codex-plugin/plugin.json": "8137d5c2892dd57436d2f838d318f0c1c7c02b10f11d3b58a1c8b7014ecb525a",
@@ -111,7 +111,7 @@
     "plugins/tensorviz-windows-arm64/bootstrap-sha256.txt": "f670d1d3899a0c1a7e8a47a66cd59f3e5f691722ca12cbda03460553de91d607",
     "plugins/tensorviz-windows-arm64/mcp.json": "f1e79bba116c957312605ae91ed1d0a3fc3ad839cec480d8c56659489f831d4c",
     "plugins/tensorviz-windows-arm64/plugin.json": "8137d5c2892dd57436d2f838d318f0c1c7c02b10f11d3b58a1c8b7014ecb525a",
-    "plugins/tensorviz-windows-arm64/runtime-lock.json": "231bba1faa4a9a333f93b15046ae15ad593f93103e17374a075b9ad172d9ccdb",
+    "plugins/tensorviz-windows-arm64/runtime-lock.json": "23158577144334dc198826a69257a846386fc1deb9dd6f22606a7860b5b060fc",
     "plugins/tensorviz-windows-arm64/scripts/tensorviz-bootstrap.exe": "49df0ace723be3a45901ca2d3d3d9ab3c6c29a2e2ccee465d7fcff6b7b2715c9",
     "plugins/tensorviz-windows-x64/.codex-plugin/plugin.json": "9caae0ab3dff086796c1d9ec133b5ec7f51ffb55e98a0cdc4b3b52138ad596a4",
     "plugins/tensorviz-windows-x64/DEPENDENCY_NOTICES.md": "f8cd00561e4e8dc39c3e10a770f037708ebc23be03621c2a80e35df5de3bf8f6",
@@ -119,7 +119,7 @@
     "plugins/tensorviz-windows-x64/bootstrap-sha256.txt": "41d91e4eaf23f77828465eca4d4eefc2f2254757ec1a05c0e918ff2ddc39cb28",
     "plugins/tensorviz-windows-x64/mcp.json": "f1e79bba116c957312605ae91ed1d0a3fc3ad839cec480d8c56659489f831d4c",
     "plugins/tensorviz-windows-x64/plugin.json": "9caae0ab3dff086796c1d9ec133b5ec7f51ffb55e98a0cdc4b3b52138ad596a4",
-    "plugins/tensorviz-windows-x64/runtime-lock.json": "ee7dcc69ca1170178eb58cf8d5ed4170e65a564f62e3365f87a50d4ab2d1f9ba",
+    "plugins/tensorviz-windows-x64/runtime-lock.json": "38cd5677d142240f073088a7588bde07cd61762f858161ac040ca3c4315b016b",
     "plugins/tensorviz-windows-x64/scripts/tensorviz-bootstrap.exe": "27857b2edb96d5efa0081830ba9d0bdf7d6d0b282a5494d4f0f252da4fa71a08"
   }
 }

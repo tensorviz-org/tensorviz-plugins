@@ -11,14 +11,14 @@ the release test environment.
 Claude Code supports the existing public catalog:
 
 ```sh
-claude plugin marketplace add tensorviz-org/tensorviz
+claude plugin marketplace add tensorviz-org/tensorviz-plugins
 claude plugin install tensorviz@tensorviz-standalone --scope user
 ```
 
 For Codex:
 
 ```sh
-codex plugin marketplace add tensorviz-org/tensorviz
+codex plugin marketplace add tensorviz-org/tensorviz-plugins
 codex plugin add tensorviz@tensorviz-standalone
 ```
 
