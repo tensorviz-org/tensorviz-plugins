@@ -2,8 +2,8 @@
 
 This page is the compiled plugin archive's install guide. That archive cannot
 rebuild the runtime; the launcher downloads the pinned artifact, and users do
-not need a source checkout or build tools to use it. The canonical repository contains TensorViz source and an audited integration catalog under
-`distribution/plugin-catalog/`. The catalog ZIP contains only the integration export.
+not need a source checkout or build tools to use it. The public distribution repository contains only the audited integration,
+not the private source history.
 `runtime-lock.json` pins the exact platform, CPython ABI, URL and SHA-256 digest.
 The candidate's download URL must be published before installation works outside
 the release test environment.
@@ -23,7 +23,8 @@ codex plugin add tensorviz@tensorviz-standalone
 ```
 
 For a local catalog, extract `tensorviz-catalog-1.0.3.zip` into a persistent
-directory and use that absolute path instead. Do not substitute GitHub's source ZIP for the complete catalog ZIP. The compiled runtime downloads on the first
+directory and use that absolute path instead. Never register the private source
+repository as a marketplace. The compiled runtime downloads on the first
 connection. Updating the plugin selects its new pinned runtime; an existing chat
 keeps its session's resources. Start a new chat to use the new version.
 
@@ -107,10 +108,9 @@ placeholders in these source templates. `PUBLICATION.json` records the exact
 integration inventory, hashes and runtime provenance. Both client locks must
 match the publication lock. The source repository native release workflow publishes
 runtime archives, client ZIPs, and the catalog ZIP under `v1.0.3`,
-in the canonical source repository. Release tags identify the reviewed source commit;
-PUBLICATION.json binds the generated integration to that build source. A subsequent
-catalog commit may reference it without changing the immutable source release tag.
-The catalog is a non-destructive overlay, never a replacement of source main.
+in the public distribution repository. Tags identify audited export commits;
+PUBLICATION.json binds each export to its reviewed private source SHA. It never
+replaces source main or copies private Git history.
 Local export alone does not publish an asset.
 
 ## T3 Code

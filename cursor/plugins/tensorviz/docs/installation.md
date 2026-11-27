@@ -41,10 +41,9 @@ It contains `.agents/plugins/marketplace.json`, `.claude-plugin/marketplace.json
 and the plugin directories with pinned runtime locks. The separate per-client
 plugin ZIPs do not contain the marketplace catalogs.
 
-The canonical repository exposes root client indexes pointing to the audited
-`distribution/plugin-catalog/` tree. Its release tags identify reviewed source,
-not a distribution-only export. Use the complete catalog ZIP for the local
-installation commands below, not a GitHub source archive.
+The public distribution repository and its version tags contain the audited
+integration catalog. The private `tensorviz` source repository is not an
+installation catalog. The catalog ZIP provides the same complete export.
 
 Then choose your client, replacing the example path with the absolute path to
 the extracted catalog:
