@@ -1,6 +1,6 @@
 {
   "name": "tensorviz",
-  "version": "0.1.48",
+  "version": "1.0.3",
   "description": "Explore local PyTorch models with tensorViz.",
   "author": {
     "name": "TensorViz",
@@ -8,5 +8,5 @@
   },
   "license": "MIT",
   "homepage": "https://tensorviz.dev",
-  "repository": "https://github.com/tensorviz-org/tensorviz-plugins"
+  "repository": "https://github.com/tensorviz-org/tensorviz"
 }

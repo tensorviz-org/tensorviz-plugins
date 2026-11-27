@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tensorviz",
-  "version": "0.1.48",
+  "version": "1.0.3",
   "description": "Explore local PyTorch models with tensorViz.",
   "author": {
     "name": "TensorViz",
@@ -9,7 +9,7 @@
   },
   "license": "MIT",
   "homepage": "https://tensorviz.dev",
-  "repository": "https://github.com/tensorviz-org/tensorviz-plugins",
+  "repository": "https://github.com/tensorviz-org/tensorviz",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -28,9 +28,9 @@
           "Explain this PyTorch model and show its TensorViz graph."
         ],
         "websiteURL": "https://tensorviz.dev",
-        "supportURL": "https://github.com/tensorviz-org/tensorviz-plugins/blob/main/SUPPORT.md",
-        "privacyPolicyURL": "https://github.com/tensorviz-org/tensorviz-plugins/blob/main/PRIVACY.md",
-        "termsOfServiceURL": "https://github.com/tensorviz-org/tensorviz-plugins/blob/main/TERMS.md"
+        "supportURL": "https://github.com/tensorviz-org/tensorviz/blob/main/distribution/plugin-catalog/SUPPORT.md",
+        "privacyPolicyURL": "https://github.com/tensorviz-org/tensorviz/blob/main/distribution/plugin-catalog/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/tensorviz-org/tensorviz/blob/main/distribution/plugin-catalog/TERMS.md"
       }
     }
   }
