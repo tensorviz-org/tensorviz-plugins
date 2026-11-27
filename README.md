@@ -1,11 +1,32 @@
-<!-- Compiled release archive template. Workflows run in tensorviz-org/tensorviz;
-public releases and the installation catalog stay in tensorviz-org/tensorviz-plugins. -->
-
 # tensorViz for coding agents
 
-**Open a local PyTorch model as an interactive graph from Claude Code, Codex,
-Cursor or T3 Code: measured tensor shapes, links to source, and agent edits you
-review before they're applied. No torch.export or ONNX conversion needed.**
+**Open a local PyTorch model as an interactive graph from Claude Code, Codex or
+Cursor: measured tensor shapes, links to source, and a graph diff of what
+changed. No torch.export or ONNX conversion needed.**
+
+![Graph diff in tensorViz comparing a model with HEAD: a ReLU became a GELU, a LayerNorm was added, and a Linear layer grew from 32 to 64 output features](https://raw.githubusercontent.com/tensorviz-org/tensorviz-plugins/main/docs/images/graph-diff.png)
+
+## Quick install
+
+Claude Code:
+
+```sh
+claude plugin marketplace add tensorviz-org/tensorviz-plugins
+claude plugin install tensorviz@tensorviz-standalone --scope user
+```
+
+Codex:
+
+```sh
+codex plugin marketplace add tensorviz-org/tensorviz-plugins
+codex plugin add tensorviz@tensorviz-standalone
+```
+
+Then start a new chat in your model project and ask: “Use tensorViz to open my
+PyTorch model and show its graph.” For Cursor, Windows and requirements, see the
+sections below. Prefer your editor? The same graph is in the
+[VS Code extension](https://marketplace.visualstudio.com/items?itemName=tensorviz.tensorviz-vscode),
+also on [Open VSX](https://open-vsx.org/extension/tensorviz/tensorviz-vscode).
 
 ## Contents
 
@@ -14,7 +35,6 @@ review before they're applied. No torch.export or ONNX conversion needed.**
 - [Install in Codex](#install-in-codex)
 - [Install in Claude Code](#install-in-claude-code)
 - [Install in Cursor](#install-in-cursor)
-- [Install in T3 Code](#install-in-t3-code)
 - [Use tensorViz](#use-tensorviz)
 - [External services and local data](#external-services-and-local-data)
 
@@ -23,10 +43,9 @@ graph. See how tensors move between layers, inspect their measured shapes, and
 refresh the graph after editing your model.
 
 **Choose your app:** [Codex](#install-in-codex) ·
-[Claude Code](#install-in-claude-code) · [Cursor](#install-in-cursor) ·
-[T3 Code](#install-in-t3-code)
+[Claude Code](#install-in-claude-code) · [Cursor](#install-in-cursor)
 
-This compiled candidate supports **macOS ARM64/x64, Linux glibc x64/ARM64, and native Windows x64/ARM64 in Codex**. The plugin runs locally and does
+This release supports **macOS ARM64/x64, Linux glibc x64/ARM64, and native Windows x64/ARM64 in Codex**. The plugin runs locally and does
 not require the tensorViz VS Code extension or a separate Node.js installation.
 
 ## Requirements
@@ -40,16 +59,14 @@ not require the tensorViz VS Code extension or a separate Node.js installation.
   matching PyTorch wheels/model dependencies is not guaranteed. CUDA remains unverified.
 - **CPython 3.12** with compatible PyTorch and your model's dependencies, or
   tensorViz's managed Python setup when no compatible environment is available.
-- A local PyTorch model project and **Codex, Claude Code, Cursor, or T3 Code with its Codex provider** with plugins
+- A local PyTorch model project and **Codex, Claude Code or Cursor** with plugins
   enabled. Your coding client's account and tool permissions still apply;
   tensorViz does not require its own account or provider API key.
 - Internet access for the initial runtime download and any approved Python setup.
 
 The launcher selects the **MCP execution host** with `uname`, not the desktop
-showing your client. Linux needs a catalog that actually pins a Linux asset;
-installed 0.3.104 remains Darwin-only until a new runtime is published. This source
-change does not update existing releases. Remote browser links require forwarding
-from that host; SSH environment variables do not select a desktop runtime.
+showing your client. Remote browser links require forwarding from that host; SSH
+environment variables do not select a desktop runtime.
 
 ## Download
 
@@ -59,7 +76,7 @@ A complete catalog ZIP is also available for local marketplace installation.
 For a manual download, open the
 [Releases page](https://github.com/tensorviz-org/tensorviz-plugins/releases),
 choose a version, expand **Assets**, and download the ZIP for your app.
-The links below are for **[preview 1.0.3](https://github.com/tensorviz-org/tensorviz-plugins/releases/tag/v1.0.3)**:
+The links below are for **[1.0.3](https://github.com/tensorviz-org/tensorviz-plugins/releases/tag/v1.0.3)**:
 
 | Client | Plugin download | Installation |
 | --- | --- | --- |
@@ -178,34 +195,15 @@ first.
 Cursor's [local plugin guide](https://cursor.com/docs/plugins#test-plugins-locally)
 describes this import flow. Graph display can use a local browser when the client
 cannot display the Model graph panel. Check [support](SUPPORT.md) for this
-preview's compatibility limits.
-
-## Install in T3 Code
-
-Preview 0.3.20 adds the interactive **Model graph** panel to T3's Codex chats,
-including the Mac desktop app. Install tensorViz with the [Codex commands above](#install-in-codex)
-in the Codex profile selected under **T3 Settings → Providers → Codex**. Then
-start a new Codex thread or choose **Restart agent session**.
-
-Ask: “Use tensorViz to capture my PyTorch model with its saved inputs, then call
-open_graph_panel to show the interactive Model graph in this chat.” Include the
-model file and class if the project has more than one model.
-
-The panel displays inline, expands to fullscreen, and shares your selected layer
-with the agent. Reading captured details does not execute the model; Refresh
-retains the normal approval flow. Desktop acceptance used
-**T3 0.0.46-nightly.20261012.3035**. Stable **0.0.45** supports capture and inspection
-with a local browser graph, but did not render the embedded panel in testing.
-See the [T3 setup and troubleshooting guide](BUILD.md#t3-code), including custom
-Codex profiles and agent-session lifetime.
+release's compatibility limits.
 
 ## Included integration
 
 The plugin ships the `model-workflow` skill and a local MCP server with **30
 tools**: 26 agent tools and four tools reserved for the Model graph app. See the
 [tool inventory and integration boundaries](BUILD.md#tools-and-integration-boundaries).
-There are no separate bundled slash commands. T3 uses the Codex integration;
-Claude Cowork and other clients have not been verified for this release.
+There are no separate bundled slash commands. Claude Cowork and other clients
+have not been verified for this release.
 
 ## Use tensorViz
 
@@ -249,7 +247,7 @@ Keep private graph links out of public issues and messages.
 
 See [troubleshooting, updates, and removal](docs/installation.md),
 [runtime installation details](BUILD.md), [privacy](PRIVACY.md), [terms](TERMS.md),
-and [support](SUPPORT.md). The integration's license does not establish licensing
+[security](SECURITY.md) and [support](SUPPORT.md). The integration's license does not establish licensing
 for third-party components inside the compiled runtime.
 
 ## External services and local data

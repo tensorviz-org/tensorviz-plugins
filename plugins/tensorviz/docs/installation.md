@@ -6,11 +6,12 @@
 - [T3 Code and large graphs](#t3-code-and-large-graphs)
 - [Troubleshooting](#troubleshooting)
 - [Update or remove](#update-or-remove)
+- [Switch from the tensorviz-org/tensorviz source](#switch-from-the-tensorviz-orgtensorviz-source)
 - [Documentation verification](#documentation-verification)
 - [Release export preservation — October 13, 2026](#release-export-preservation-october-13-2026)
 
 The [README](../README.md) contains the download links, client installation
-commands, and first-use prompts for the published 1.0.3 preview. This guide covers
+commands, and first-use prompts for the published 1.0.3 release. This guide covers
 local repository installation, updates, and common setup problems.
 
 The release catalog pins macOS ARM64/x64, Linux x64 (glibc >=2.31), Linux ARM64
@@ -186,6 +187,42 @@ For a local Cursor installation, remove only
 `~/.cursor/plugins/local/tensorviz` and reload Cursor. Removing the plugin does not
 remove your model code, project recipes, Python environments, runtime cache, or
 saved tensorViz permission. See [privacy and local data](../PRIVACY.md).
+
+## Switch from the tensorviz-org/tensorviz source
+
+Releases 1.0.0 to 1.0.3 were briefly published from `tensorviz-org/tensorviz`,
+which is no longer public, so updates from that source fail. Check where your
+`tensorviz-standalone` catalog comes from, in the same execution environment and
+client profile as your installation:
+
+```sh
+claude plugin marketplace list --json
+```
+
+If it points to `tensorviz-org/tensorviz`, replace it with this repository:
+
+```sh
+claude plugin marketplace remove tensorviz-standalone --scope user --json
+claude plugin marketplace add tensorviz-org/tensorviz-plugins --scope user --json
+claude plugin update tensorviz@tensorviz-standalone --scope user --json
+```
+
+Keep `--scope` on removal: without it, Claude Code removes the marketplace from
+every scope. If your registration and plugin use `project` or `local` scope, use
+that scope instead of `user`. If the plugin is no longer installed in that scope,
+use `claude plugin install` instead of `update`.
+
+For Codex, check with `codex plugin marketplace list --json`, then run:
+
+```sh
+codex plugin marketplace remove tensorviz-standalone --json
+codex plugin marketplace add tensorviz-org/tensorviz-plugins --json
+codex plugin add tensorviz@tensorviz-standalone --json
+```
+
+Confirm the returned `version` and `installedPath`, then start a new chat or
+restart the client. Switching the source does not remove your project recipes,
+Python environments, runtime cache or saved tensorViz permission.
 
 ## Documentation verification
 
