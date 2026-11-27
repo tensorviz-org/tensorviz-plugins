@@ -3,6 +3,9 @@
   "owner": {
     "name": "TensorViz"
   },
+  "metadata": {
+    "description": "Open a local PyTorch model as an interactive graph from your coding agent: measured tensor shapes, links to source and graph diffs."
+  },
   "plugins": [
     {
       "name": "tensorviz",

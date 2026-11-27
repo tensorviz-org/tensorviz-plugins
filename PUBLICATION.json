@@ -65,7 +65,7 @@
   },
   "files": {
     ".agents/plugins/marketplace.json": "4d603825f6e20d44a32539aeae83d1661752393c23b74e027dc5e1df33285402",
-    ".claude-plugin/marketplace.json": "a8f63f061ca74e3765dd2ac70aabe863b2a68aaea218c2467e327214a841d91d",
+    ".claude-plugin/marketplace.json": "c8495370c41d7f55bfb575a8de3ee89747209afa5e322f004c9e3131e6994c57",
     ".cursor-plugin/marketplace.json": "45202348134d3c8ed063415e01730cc05d16d25074a7375fe17b43ab8b469762",
     "BUILD.md": "5a1180a04ab09b96e73c63a203a79c268bf07f512246cbbbd7bdd8cc13ed3533",
     "LICENSE": "86f0c26b61a8208b570903bfaf5816c35ad0195031c3bd8f9ecefef31c9cc11e",
