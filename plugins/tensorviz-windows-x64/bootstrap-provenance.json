@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "arch": "x64",
-  "version": "1.0.3",
-  "sourceRevision": "df0e5756c88b5a204cbcc83f427129a885fc97f2",
-  "sha256": "27857b2edb96d5efa0081830ba9d0bdf7d6d0b282a5494d4f0f252da4fa71a08",
+  "version": "1.0.4",
+  "sourceRevision": "c664f781928a7b137f64dedc6af8126098f1302f",
+  "sha256": "610f17a6167cc4758378d6746df157344b14c03976e0c8ce4044b2b80bc7682e",
   "bytes": 57601086,
   "noticesSha256": "f8cd00561e4e8dc39c3e10a770f037708ebc23be03621c2a80e35df5de3bf8f6"
 }

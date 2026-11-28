@@ -18,6 +18,11 @@ release before reporting.
   extracting it, the launcher checks the archive's size and SHA-256 digest
   against `runtime-lock.json` and runs nothing if they differ. The cached
   archive is checked again on every launch.
+- **Windows bootstrap.** On native Windows, Codex starts the plugin's
+  `scripts\launch.cmd`. The first start downloads the compiled bootstrap from
+  this repository's GitHub Releases over HTTPS, and every start checks its size
+  and SHA-256 against the values pinned in `launch.cmd`. A file that differs is
+  never run. The bootstrap then downloads and checks the runtime as above.
 - **Local host.** Each connection extracts the runtime into a private temporary
   directory and removes it when the connection ends. The host talks to your
   coding client over stdio as a local MCP server.

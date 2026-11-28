@@ -18,11 +18,11 @@ claude plugin install tensorviz@tensorviz-standalone --scope user
 For Codex:
 
 ```sh
-codex plugin marketplace add tensorviz-org/tensorviz-plugins
+codex plugin marketplace add tensorviz-org/tensorviz-plugins --sparse .agents/plugins --sparse plugins/tensorviz
 codex plugin add tensorviz@tensorviz-standalone
 ```
 
-For a local catalog, extract `tensorviz-catalog-1.0.3.zip` into a persistent
+For a local catalog, extract `tensorviz-catalog-1.0.4.zip` into a persistent
 directory and use that absolute path instead. Never register the private source
 repository as a marketplace. The compiled runtime downloads on the first
 connection. Updating the plugin selects its new pinned runtime; an existing chat
@@ -45,7 +45,7 @@ these instructions do not claim marketplace acceptance.
 
 ## Tools and integration boundaries
 
-The 1.0.3 host registers **30 MCP tools**. Clients that hide app-only tools
+The 1.0.4 host registers **30 MCP tools**. Clients that hide app-only tools
 expose **26** to the agent. Discover the installed server's tools and
 `list_models` capabilities before use.
 
@@ -84,14 +84,16 @@ listing.
 
 ### Compiled platform matrix
 
-The 1.0.3 production pipeline assembles six independently validated native
+The 1.0.4 production pipeline assembles six independently validated native
 archives: `darwin-arm64`, `darwin-x64`, `linux-x64`, `linux-arm64`, `win32-x64`,
 and `win32-arm64`. Linux x64 targets glibc >=2.31; Linux ARM64 targets >=2.35.
 The CPython 3.12 ABI must match the target's pinned runtime lock. A working host
 and service do not imply a compatible PyTorch wheel is available for every model.
 No separate Node.js install or source fallback is provided. Windows Codex uses
 an architecture-specific compiled bootstrap with independent source/hash
-provenance; Windows Claude Code/Cursor and musl are outside this catalog's scope.
+provenance. It is a release asset, pinned by size and SHA-256 in each Windows
+plugin's `scripts/launch.cmd`, so the catalog repository does not carry it.
+Windows Claude Code/Cursor and musl are outside this catalog's scope.
 Old operating-system versions not covered by native acceptance are not promised.
 
 Format-1 locks still describe one runtime. Format-2 catalogs map platforms to
@@ -107,7 +109,7 @@ The local exporter reads `plugin/packaging/public/` and preserves version
 placeholders in these source templates. `PUBLICATION.json` records the exact
 integration inventory, hashes and runtime provenance. Both client locks must
 match the publication lock. The source repository native release workflow publishes
-runtime archives, client ZIPs, and the catalog ZIP under `v1.0.3`,
+runtime archives, client ZIPs, and the catalog ZIP under `v1.0.4`,
 in the public distribution repository. Tags identify audited export commits;
 PUBLICATION.json binds each export to its reviewed private source SHA. It never
 replaces source main or copies private Git history.

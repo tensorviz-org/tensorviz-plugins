@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "arch": "arm64",
-  "version": "1.0.3",
-  "sourceRevision": "df0e5756c88b5a204cbcc83f427129a885fc97f2",
-  "sha256": "49df0ace723be3a45901ca2d3d3d9ab3c6c29a2e2ccee465d7fcff6b7b2715c9",
+  "version": "1.0.4",
+  "sourceRevision": "c664f781928a7b137f64dedc6af8126098f1302f",
+  "sha256": "d517381891b2c3ed09cbb5a12ef3a456f6bf92c125e16e550106b2a58b47c9a4",
   "bytes": 52857918,
   "noticesSha256": "f8cd00561e4e8dc39c3e10a770f037708ebc23be03621c2a80e35df5de3bf8f6"
 }

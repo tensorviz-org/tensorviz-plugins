@@ -18,13 +18,13 @@ claude plugin install tensorviz@tensorviz-standalone --scope user
 Codex:
 
 ```sh
-codex plugin marketplace add tensorviz-org/tensorviz-plugins
+codex plugin marketplace add tensorviz-org/tensorviz-plugins --sparse .agents/plugins --sparse plugins/tensorviz
 codex plugin add tensorviz@tensorviz-standalone
 ```
 
 Then start a new chat in your model project and ask: “Use tensorViz to open my
-PyTorch model and show its graph.” For Cursor, Windows and requirements, see the
-sections below. Prefer your editor? The same graph is in the
+PyTorch model and show its graph.” For Cursor, opencode, Windows and requirements,
+see the sections below. Prefer your editor? The same graph is in the
 [VS Code extension](https://marketplace.visualstudio.com/items?itemName=tensorviz.tensorviz-vscode),
 also on [Open VSX](https://open-vsx.org/extension/tensorviz/tensorviz-vscode).
 
@@ -35,6 +35,7 @@ also on [Open VSX](https://open-vsx.org/extension/tensorviz/tensorviz-vscode).
 - [Install in Codex](#install-in-codex)
 - [Install in Claude Code](#install-in-claude-code)
 - [Install in Cursor](#install-in-cursor)
+- [Install in opencode](#install-in-opencode)
 - [Use tensorViz](#use-tensorviz)
 - [External services and local data](#external-services-and-local-data)
 
@@ -43,7 +44,8 @@ graph. See how tensors move between layers, inspect their measured shapes, and
 refresh the graph after editing your model.
 
 **Choose your app:** [Codex](#install-in-codex) ·
-[Claude Code](#install-in-claude-code) · [Cursor](#install-in-cursor)
+[Claude Code](#install-in-claude-code) · [Cursor](#install-in-cursor) ·
+[opencode](#install-in-opencode)
 
 This release supports **macOS ARM64/x64, Linux glibc x64/ARM64, and native Windows x64/ARM64 in Codex**. The plugin runs locally and does
 not require the tensorViz VS Code extension or a separate Node.js installation.
@@ -76,24 +78,26 @@ A complete catalog ZIP is also available for local marketplace installation.
 For a manual download, open the
 [Releases page](https://github.com/tensorviz-org/tensorviz-plugins/releases),
 choose a version, expand **Assets**, and download the ZIP for your app.
-The links below are for **[1.0.3](https://github.com/tensorviz-org/tensorviz-plugins/releases/tag/v1.0.3)**:
+The links below are for **[1.0.4](https://github.com/tensorviz-org/tensorviz-plugins/releases/tag/v1.0.4)**:
 
 | Client | Plugin download | Installation |
 | --- | --- | --- |
-| Codex | [tensorviz-catalog-1.0.3.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-catalog-1.0.3.zip) | [Codex instructions](#install-in-codex) |
-| Claude Code | [tensorviz-catalog-1.0.3.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-catalog-1.0.3.zip) | [Claude Code instructions](#install-in-claude-code) |
-| Cursor | [tensorviz-cursor-1.0.3.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-cursor-1.0.3.zip) | [Cursor instructions](#install-in-cursor) |
+| Codex | [tensorviz-catalog-1.0.4.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.4/tensorviz-catalog-1.0.4.zip) | [Codex instructions](#install-in-codex) |
+| Claude Code | [tensorviz-catalog-1.0.4.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.4/tensorviz-catalog-1.0.4.zip) | [Claude Code instructions](#install-in-claude-code) |
+| Cursor | [tensorviz-cursor-1.0.4.zip](https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.4/tensorviz-cursor-1.0.4.zip) | [Cursor instructions](#install-in-cursor) |
 
 The catalog ZIP contains the local marketplaces and both client directories.
-Extract it into a persistent directory, for example `~/tensorviz-catalog-1.0.3`.
-The separate `tensorviz-1.0.3.zip` and Cursor ZIP contain single plugins,
+Extract it into a persistent directory, for example `~/tensorviz-catalog-1.0.4`.
+The separate `tensorviz-1.0.4.zip` and Cursor ZIP contain single plugins,
 not catalogs; do not pass those to `plugin marketplace add`. See
 [local installation](docs/installation.md#install-from-a-local-repository).
 
 The compiled runtime downloads automatically on first connection. You do not
 need to download or unpack the separate `tensorviz-runtime-…tar.gz` release asset.
 The launcher checks its pinned SHA-256 digest before use and caches the verified
-archive for later connections. No source checkout, build tools, Node.js or VS Code
+archive for later connections. On native Windows, the plugin's launcher also
+downloads the `tensorviz-bootstrap-…exe` asset once and checks its pinned SHA-256
+before every start. No source checkout, build tools, Node.js or VS Code
 installation is needed to use the compiled plugin. The public distribution
 repository and archives contain only the audited launcher and integration;
 the core source and its Git history are excluded. Browser-delivered JavaScript remains inspectable, and
@@ -109,11 +113,14 @@ client marketplace listing.
    server for an SSH session. Run these commands one at a time:
 
    ```sh
-   codex plugin marketplace add tensorviz-org/tensorviz-plugins
+   codex plugin marketplace add tensorviz-org/tensorviz-plugins --sparse .agents/plugins --sparse plugins/tensorviz
    codex plugin add tensorviz@tensorviz-standalone
    ```
 
    The first command adds tensorViz's plugin catalog; the second installs tensorViz.
+   The two `--sparse` paths make Codex fetch only the catalog file and this
+   plugin instead of the whole repository and its history. If your Codex CLI
+   rejects `--sparse`, update it, or leave both options out.
 
 3. Check the installation:
 
@@ -167,13 +174,13 @@ Use the **Cursor ZIP** linked above. Its launcher configuration is different
 from the Codex/Claude package. Install or update [Cursor](https://cursor.com/downloads)
 first.
 
-1. Download `tensorviz-cursor-1.0.3.zip` to your Downloads folder.
+1. Download `tensorviz-cursor-1.0.4.zip` to your Downloads folder.
 2. Keep the ZIP file in Downloads. Open the macOS **Terminal** app and, for a
    fresh installation, run:
 
    ```sh
    mkdir -p "$HOME/.cursor/plugins/local/tensorviz"
-   unzip "$HOME/Downloads/tensorviz-cursor-1.0.3.zip" \
+   unzip "$HOME/Downloads/tensorviz-cursor-1.0.4.zip" \
      -d "$HOME/.cursor/plugins/local/tensorviz"
    ```
 
@@ -182,7 +189,7 @@ first.
    tensorViz installed, follow the [update instructions](docs/installation.md#update-or-remove)
    instead of extracting over its existing files.
    These commands create Cursor's local plugin folder and unpack tensorViz into
-   it. If you downloaded a different version, replace `1.0.3` in the command
+   it. If you downloaded a different version, replace `1.0.4` in the command
    with that version.
 3. Restart Cursor or press **Command + Shift + P** and run
    **Developer: Reload Window** from the Command Palette.
@@ -196,6 +203,33 @@ Cursor's [local plugin guide](https://cursor.com/docs/plugins#test-plugins-local
 describes this import flow. Graph display can use a local browser when the client
 cannot display the Model graph panel. Check [support](SUPPORT.md) for this
 release's compatibility limits.
+
+## Install in opencode
+
+opencode has no plugin format, so the Claude Code/Codex plugin in this
+repository includes a setup script for it. The script works on macOS and Linux
+and needs Node.js to run; the server it registers does not. Clone this
+repository, register the plugin for your model project, then download and verify
+the runtime before the first connection:
+
+```sh
+git clone https://github.com/tensorviz-org/tensorviz-plugins.git
+node tensorviz-plugins/plugins/tensorviz/scripts/install-opencode.cjs --project /path/to/your/model --write
+sh tensorviz-plugins/plugins/tensorviz/scripts/launch.sh --prepare-runtime
+```
+
+The script adds a local `tensorviz` MCP server to the project's opencode config
+and links the `model-workflow` skill under `.opencode/skills/`. Omit `--write` to
+preview the changes, pass `--global` instead of `--project` for your user
+config, and add `--remove` to delete only tensorViz entries. The prepare command
+matters because opencode gives a local server 30 seconds to start, which a first
+download on a slow network can exceed. Restart opencode, check with
+`opencode mcp list`, and use the [example prompt below](#use-tensorviz).
+
+The config points into the clone, so keep it in place. After
+`git -C tensorviz-plugins pull`, run the prepare command again. This setup was
+checked with opencode 1.15 on macOS, up to `opencode mcp list` showing the
+server connected; agent sessions in opencode have not been verified.
 
 ## Included integration
 

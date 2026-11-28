@@ -1,60 +1,60 @@
 {
   "formatVersion": 2,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "runtimes": {
     "darwin-arm64": {
       "formatVersion": 1,
-      "version": "1.0.3",
+      "version": "1.0.4",
       "platform": "darwin-arm64",
       "pythonABI": "cpython-312-darwin",
-      "sha256": "3710826789a5e1d02d9bc5a5bde83d878af4d3dfab1fab8516f64221565fab75",
-      "bytes": 36348258,
-      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-darwin-arm64.tar.gz"
+      "sha256": "c8d0f176191e43217f465ab09a6c45357c9aa0dd13083fc4786e655bfeee5e79",
+      "bytes": 36347682,
+      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.4/tensorviz-runtime-1.0.4-darwin-arm64.tar.gz"
     },
     "darwin-x64": {
       "formatVersion": 1,
-      "version": "1.0.3",
+      "version": "1.0.4",
       "platform": "darwin-x64",
       "pythonABI": "cpython-312-darwin",
-      "sha256": "31bb8efc9a7a424b3dc029e6a02b4d9f9bd8e8e87d1972f1cce7b81d53bb6dcf",
-      "bytes": 38447113,
-      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-darwin-x64.tar.gz"
+      "sha256": "dff1638cbc16f6e20fc52f5c7380b4bf986b54381b6cc25bb43a0a513c80a175",
+      "bytes": 38446878,
+      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.4/tensorviz-runtime-1.0.4-darwin-x64.tar.gz"
     },
     "linux-arm64": {
       "formatVersion": 1,
-      "version": "1.0.3",
+      "version": "1.0.4",
       "platform": "linux-arm64",
       "pythonABI": "cpython-312-aarch64-linux-gnu",
-      "sha256": "54679380376a3773b77cc40cb1fec16700f759aadbc5df06754cd04908d47a60",
-      "bytes": 42393368,
-      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-linux-arm64.tar.gz"
+      "sha256": "bf520b1ab22f6573baf6f5f1bfc7eba179651bf06e002e5a265bd962adbdab71",
+      "bytes": 42396223,
+      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.4/tensorviz-runtime-1.0.4-linux-arm64.tar.gz"
     },
     "linux-x64": {
       "formatVersion": 1,
-      "version": "1.0.3",
+      "version": "1.0.4",
       "platform": "linux-x64",
       "pythonABI": "cpython-312-x86_64-linux-gnu",
-      "sha256": "d18cd774b90947d092058a6a702809542f41428b92f88ad561a59db586df1c5d",
-      "bytes": 43579023,
-      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-linux-x64.tar.gz"
+      "sha256": "d8107b9298b31913892c1028a9554bb8529a130c4c3b7f44bd1c42ee6bd90b44",
+      "bytes": 43578204,
+      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.4/tensorviz-runtime-1.0.4-linux-x64.tar.gz"
     },
     "win32-arm64": {
       "formatVersion": 1,
-      "version": "1.0.3",
+      "version": "1.0.4",
       "platform": "win32-arm64",
       "pythonABI": "cp312-win_arm64",
-      "sha256": "618a07a40d27f4da76f750ccc56f9fdceb34c70669fa0f9570fae5c09b1453b8",
-      "bytes": 32848809,
-      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-win32-arm64.tar.gz"
+      "sha256": "079e7c106296ca996aa4b4fb30a3d9b0b643b819a51625500d844dbde73760f4",
+      "bytes": 32849806,
+      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.4/tensorviz-runtime-1.0.4-win32-arm64.tar.gz"
     },
     "win32-x64": {
       "formatVersion": 1,
-      "version": "1.0.3",
+      "version": "1.0.4",
       "platform": "win32-x64",
       "pythonABI": "cp312-win_amd64",
-      "sha256": "c5a2e8c026093218b9176d248cfab878b3f74979b4e6b339d722820ba3d6913b",
-      "bytes": 35660112,
-      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.3/tensorviz-runtime-1.0.3-win32-x64.tar.gz"
+      "sha256": "105d1507baf3e52efa19887fee244fde9894436d33a1bc0baed68048c389ca02",
+      "bytes": 35659455,
+      "url": "https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.4/tensorviz-runtime-1.0.4-win32-x64.tar.gz"
     }
   }
 }

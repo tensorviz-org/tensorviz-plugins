@@ -6,7 +6,7 @@
       "args": [
         "/d",
         "/c",
-        ".\\scripts\\tensorviz-bootstrap.exe"
+        ".\\scripts\\launch.cmd"
       ],
       "cwd": "."
     }

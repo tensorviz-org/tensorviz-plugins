@@ -1,6 +1,6 @@
 {
   "name": "tensorviz",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Explore local PyTorch models with tensorViz.",
   "author": {
     "name": "TensorViz",
