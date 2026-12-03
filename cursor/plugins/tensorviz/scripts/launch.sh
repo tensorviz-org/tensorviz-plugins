@@ -125,6 +125,9 @@ session=$(mktemp -d "${TMPDIR:-/tmp}/tensorviz-native.XXXXXX")
 # inherited caller cache. Preserve TMPDIR so cross-host locks still coordinate.
 TORCHINDUCTOR_CACHE_DIR="$session/.torchinductor"
 export TORCHINDUCTOR_CACHE_DIR
+# `remote setup` prints this installation's launcher for a client's MCP settings.
+TENSORVIZ_PLUGIN_ROOT=$plugin
+export TENSORVIZ_PLUGIN_ROOT
 # Noninteractive sh gives asynchronous jobs /dev/null on fd 0; save MCP stdin first.
 exec 3<&0
 "$session/tensorviz-host" "$@" <&3 3<&- &

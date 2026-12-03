@@ -1,13 +1,13 @@
 @echo off
-rem TensorViz 1.0.4 launcher for native Windows x64. Codex runs it from the plugin
+rem TensorViz 1.0.5 launcher for native Windows x64. Codex runs it from the plugin
 rem folder with cmd.exe /d /c. The first start downloads the pinned bootstrap from the
 rem release; every start checks its size and SHA-256 and runs it only if both match.
 setlocal EnableExtensions DisableDelayedExpansion
 set "TV_DIR=%~dp0"
 set "TV_EXE=%~dp0tensorviz-bootstrap.exe"
 set "TV_PART=%~dp0tensorviz-bootstrap.exe.part"
-set "TV_URL=https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.4/tensorviz-bootstrap-1.0.4-win32-x64.exe"
-set "TV_SHA256=610f17a6167cc4758378d6746df157344b14c03976e0c8ce4044b2b80bc7682e"
+set "TV_URL=https://github.com/tensorviz-org/tensorviz-plugins/releases/download/v1.0.5/tensorviz-bootstrap-1.0.5-win32-x64.exe"
+set "TV_SHA256=2ac9a0a738c45ed36134bd4ad3b20c633c586fec662488c3e01ca639fd24be40"
 set "TV_BYTES=57601086"
 call :verify "%TV_EXE%" || call :install || exit /b 1
 "%TV_EXE%" %*

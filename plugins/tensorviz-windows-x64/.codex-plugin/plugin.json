@@ -1,6 +1,6 @@
 {
   "name": "tensorviz-windows-x64",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "TensorViz local MCP for native Windows x64. No separate Node.js installation.",
   "mcpServers": "./mcp.json",
   "requires_local_executor": true

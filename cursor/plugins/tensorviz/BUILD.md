@@ -22,7 +22,7 @@ codex plugin marketplace add tensorviz-org/tensorviz-plugins --sparse .agents/pl
 codex plugin add tensorviz@tensorviz-standalone
 ```
 
-For a local catalog, extract `tensorviz-catalog-1.0.4.zip` into a persistent
+For a local catalog, extract `tensorviz-catalog-1.0.5.zip` into a persistent
 directory and use that absolute path instead. Never register the private source
 repository as a marketplace. The compiled runtime downloads on the first
 connection. Updating the plugin selects its new pinned runtime; an existing chat
@@ -45,15 +45,15 @@ these instructions do not claim marketplace acceptance.
 
 ## Tools and integration boundaries
 
-The 1.0.4 host registers **30 MCP tools**. Clients that hide app-only tools
-expose **26** to the agent. Discover the installed server's tools and
+The 1.0.5 host registers **31 MCP tools**. Clients that hide app-only tools
+expose **27** to the agent. Discover the installed server's tools and
 `list_models` capabilities before use.
 
 | Purpose | Tools |
 | --- | --- |
 | Discover and inspect graphs | `list_models`, `get_graph`, `inspect_nodes`, `get_selection`, `focus_view` |
 | Capture and environment | `open_graph`, `get_execution_environment` |
-| Retained execution evidence | `list_captures`, `inspect_capture`, `get_model_context`, `find_computation`, `query_computation`, `analyze_computation_change` |
+| Retained execution evidence | `list_captures`, `inspect_capture`, `compare_captures`, `get_model_context`, `find_computation`, `query_computation`, `analyze_computation_change` |
 | Saved setup | `get_graph_setup`, `suggest_graph_inputs`, `configure_graph_setup`, `configure_graph_environment` |
 | Validation runs | `validate_model`, `get_run`, `inspect_run`, `cancel_run`, `compare_runs` |
 | Graph display and source diff | `open_graph_view`, `open_graph_panel`, `open_graph_diff` |
@@ -84,7 +84,7 @@ listing.
 
 ### Compiled platform matrix
 
-The 1.0.4 production pipeline assembles six independently validated native
+The 1.0.5 production pipeline assembles six independently validated native
 archives: `darwin-arm64`, `darwin-x64`, `linux-x64`, `linux-arm64`, `win32-x64`,
 and `win32-arm64`. Linux x64 targets glibc >=2.31; Linux ARM64 targets >=2.35.
 The CPython 3.12 ABI must match the target's pinned runtime lock. A working host
@@ -109,7 +109,7 @@ The local exporter reads `plugin/packaging/public/` and preserves version
 placeholders in these source templates. `PUBLICATION.json` records the exact
 integration inventory, hashes and runtime provenance. Both client locks must
 match the publication lock. The source repository native release workflow publishes
-runtime archives, client ZIPs, and the catalog ZIP under `v1.0.4`,
+runtime archives, client ZIPs, and the catalog ZIP under `v1.0.5`,
 in the public distribution repository. Tags identify audited export commits;
 PUBLICATION.json binds each export to its reviewed private source SHA. It never
 replaces source main or copies private Git history.
